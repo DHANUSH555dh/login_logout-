@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music & Movie Recommendation System — Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="glass-card" id="authCard">
+      <div class="brand">
+        <div class="logo">MM</div>
+        <div class="brand-text">
+          <h1>Music & Movie</h1>
+          <p>Recommendation System</p>
+        </div>
+      </div>
+
+      <div class="forms">
+        <!-- LOGIN -->
+        <form id="loginForm" class="form active">
+          <h2>Welcome Back</h2>
+          <div class="input-group">
+            <input type="email" id="loginEmail" placeholder="Email" required />
+          </div>
+          <div class="input-group">
+            <input type="password" id="loginPassword" placeholder="Password" required />
+          </div>
+          <button type="submit" class="btn primary">Login</button>
+          <p class="muted">Don't have an account? <a href="#" id="showSignup">Sign up</a></p>
+          <p id="loginMsg" class="message"></p>
+        </form>
+
+        <!-- SIGNUP -->
+        <form id="signupForm" class="form">
+          <h2>Create Account</h2>
+          <div class="input-group">
+            <input type="text" id="signupName" placeholder="Full name" required />
+          </div>
+          <div class="input-group">
+            <input type="email" id="signupEmail" placeholder="Email" required />
+          </div>
+          <div class="input-group">
+            <input type="password" id="signupPassword" placeholder="Password" required />
+          </div>
+          <button type="submit" class="btn primary">Sign up</button>
+          <p class="muted">Already have an account? <a href="#" id="showLogin">Login</a></p>
+          <p id="signupMsg" class="message"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — Music & Movie Recommendation System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dash-bg">
+    <header class="dash-header">
+      <div class="dash-brand">
+        <div class="logo small">MM</div>
+        <div class="brand-text small">
+          <strong>Music & Movie</strong>
+          <span>Recommendation System</span>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="feedbackBtn" class="btn outline">Feedback</button>
+        <button id="logoutBtn" class="btn danger">Logout</button>
+      </div>
+    </header>
+
+    <main class="dash-main">
+      <h1 id="welcomeLine">Welcome!</h1>
+      <p class="lead">This is your dashboard — you can place your recommendation UI here.</p>
+
+      <!-- simple placeholder content -->
+      <div class="panel">
+        <h3>Your recent activity</h3>
+        <p>No activity yet — try giving feedback!</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Feedback Modal -->
+  <div class="modal" id="feedbackModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <h2>Rate Your Experience</h2>
+      <div class="stars" id="stars">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <textarea id="feedbackComment" rows="3" placeholder="Optional comment..."></textarea>
+      <div style="display:flex; gap:10px; margin-top:12px;">
+        <button id="submitFeedback" class="btn primary">Submit</button>
+        <button id="cancelFeedback" class="btn outline">Cancel</button>
+      </div>
+      <p id="feedbackMsg" class="message"></p>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
